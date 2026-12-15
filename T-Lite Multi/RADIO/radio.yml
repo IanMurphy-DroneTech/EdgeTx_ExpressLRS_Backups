@@ -1,0 +1,115 @@
+checksum: 64472
+manuallyEdited: 0
+semver: 2.8.1
+board: tlite
+calib: 
+   Rud:
+      mid: 1262
+      spanNeg: 511
+      spanPos: 490
+   Ele:
+      mid: 764
+      spanNeg: 506
+      spanPos: 519
+   Thr:
+      mid: 1242
+      spanNeg: 436
+      spanPos: 464
+   Ail:
+      mid: 724
+      spanNeg: 453
+      spanPos: 478
+currModel: 4
+contrast: 25
+vBatWarn: 31
+txVoltageCalibration: 0
+backlightMode: backlight_mode_all
+antennaMode: MODE_PER_MODEL
+disableRtcWarning: 0
+keysBacklight: 0
+internalModule: TYPE_MULTIMODULE
+trainer: 
+   mix: 
+      0:
+         srcChn: 3
+         mode: REPL
+         studWeight: 100
+      1:
+         srcChn: 1
+         mode: REPL
+         studWeight: 100
+      2:
+         srcChn: 2
+         mode: REPL
+         studWeight: 100
+      3:
+         srcChn: 0
+         mode: REPL
+         studWeight: 100
+view: 2
+fai: 0
+beepMode: mode_nokeys
+alarmsFlash: 0
+disableMemoryWarning: 0
+disableAlarmWarning: 0
+stickMode: 1
+timezone: 0
+adjustRTC: 0
+inactivityTimer: 10
+internalModuleBaudrate: 0
+splashMode: 3
+hapticMode: mode_nokeys
+switchesDelay: 0
+lightAutoOff: 2
+templateSetup: 21
+PPM_Multiplier: 0
+hapticLength: 2
+beepLength: 2
+hapticStrength: 2
+gpsFormat: 0
+speakerPitch: 0
+speakerVolume: 7
+vBatMin: 32
+vBatMax: 42
+backlightBright: 0
+globalTimer: 131570
+bluetoothBaudrate: 0
+bluetoothMode: OFF
+countryCode: 0
+pwrOnSpeed: 2
+pwrOffSpeed: 1
+noJitterFilter: 1
+imperial: 0
+disableRssiPoweroffAlarm: 0
+USBMode: 0
+jackMode: 0
+ttsLanguage: "en"
+beepVolume: 2
+wavVolume: 4
+varioVolume: 2
+backgroundVolume: 3
+varioPitch: 0
+varioRange: 0
+varioRepeat: 0
+serialPort: 
+   VCP:
+      mode: CLI
+      power: 0
+backlightColor: 0
+switchConfig: 
+   SA:
+      type: 3pos
+      name: ""
+   SB:
+      type: 3pos
+      name: ""
+   SC:
+      type: 2pos
+      name: ""
+   SD:
+      type: 2pos
+      name: ""
+bluetoothName: ""
+ownerRegistrationID: "106248Q-"
+rotEncMode: 0
+uartSampleMode: 0
