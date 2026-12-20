@@ -1,8 +1,8 @@
-checksum: 23529
+checksum: 8159
 manuallyEdited: 0
 timezoneMinutes: 0
 ppmunit: 0
-semver: 2.12.2
+semver: 2.12.6
 board: boxer
 calib: 
    LH:
@@ -61,7 +61,7 @@ trainer:
          srcChn: 0
          mode: REPL
          studWeight: 100
-view: 18
+view: 2
 fai: 0
 beepMode: mode_all
 alarmsFlash: 0
@@ -88,7 +88,7 @@ speakerVolume: 17
 vBatMin: 60
 vBatMax: 84
 backlightBright: 40
-globalTimer: 367029
+globalTimer: 369465
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0
@@ -163,5 +163,6 @@ disableTrainerPoweroffAlarm: 0
 disablePwrOnOffHaptic: 0
 modelQuickSelect: 0
 oneLogPerDay: 0
+keyLockEnabled: 0
 invertLCD: 0
 pwrOffIfInactive: 0

@@ -1,9 +1,6 @@
 semver: 2.12.2
 header: 
    name: "ELRS"
-   modelId: 
-      0:
-         val: 2
 timers: 
    0:
       start: 0
