@@ -1,9 +1,6 @@
-semver: 2.8.1
+semver: 2.12.6
 header: 
-   name: "ELRS"
-   modelId: 
-      1:
-         val: 2
+   name: "ELRS250100"
 timers: 
    0:
       start: 0
@@ -15,6 +12,7 @@ timers:
       persistent: 0
       countdownStart: -1
       showElapsed: 0
+      extraHaptic: 0
       name: ""
    1:
       start: 0
@@ -26,6 +24,7 @@ timers:
       persistent: 0
       countdownStart: -1
       showElapsed: 0
+      extraHaptic: 0
       name: ""
    2:
       start: 0
@@ -37,6 +36,7 @@ timers:
       persistent: 0
       countdownStart: -1
       showElapsed: 0
+      extraHaptic: 0
       name: ""
 telemetryProtocol: 0
 thrTrim: 0
@@ -51,139 +51,159 @@ extendedTrims: 0
 throttleReversed: 0
 enableCustomThrottleWarning: 0
 disableTelemetryWarning: 0
+showInstanceIds: 0
+checklistInteractive: 0
 customThrottleWarningPosition: 0
 beepANACenter: 0
 mixData: 
  -
-   weight: 100
    destCh: 0
-   srcRaw: I0
+   srcRaw: "I0"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: 100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: 100
    destCh: 1
-   srcRaw: I1
+   srcRaw: "I1"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: 100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: 100
    destCh: 2
-   srcRaw: I2
+   srcRaw: "I2"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: 100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: 100
    destCh: 3
-   srcRaw: I3
+   srcRaw: "I3"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: 100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: 100
    destCh: 4
-   srcRaw: SD
+   srcRaw: "SD"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
-   offset: 0
-   swtch: "NONE"
+   delayPrec: 0
+   speedPrec: 0
    flightModes: 000000000
-   delayUp: 0
-   delayDown: 0
-   speedUp: 0
-   speedDown: 0
-   name: ""
- -
-   weight: -100
-   destCh: 5
-   srcRaw: SA
-   carryTrim: 0
-   mixWarn: 0
-   mltpx: ADD
-   offset: 0
-   swtch: "NONE"
-   flightModes: 000000000
-   delayUp: 0
-   delayDown: 0
-   speedUp: 0
-   speedDown: 0
-   name: ""
- -
    weight: 100
+   offset: 0
+   swtch: "NONE"
+   delayUp: 0
+   delayDown: 0
+   speedUp: 0
+   speedDown: 0
+   name: ""
+ -
+   destCh: 5
+   srcRaw: "SA"
+   carryTrim: 0
+   mixWarn: 0
+   mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: -100
+   offset: 0
+   swtch: "NONE"
+   delayUp: 0
+   delayDown: 0
+   speedUp: 0
+   speedDown: 0
+   name: ""
+ -
    destCh: 6
-   srcRaw: SC
+   srcRaw: "SC"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: 100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: -100
    destCh: 7
-   srcRaw: SB
+   srcRaw: "SB"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: -100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
    speedDown: 0
    name: ""
  -
-   weight: -100
    destCh: 9
-   srcRaw: SB
+   srcRaw: "SB"
    carryTrim: 0
    mixWarn: 0
    mltpx: ADD
+   delayPrec: 0
+   speedPrec: 0
+   flightModes: 000000000
+   weight: -100
    offset: 0
    swtch: "NONE"
-   flightModes: 000000000
    delayUp: 0
    delayDown: 0
    speedUp: 0
@@ -194,58 +214,58 @@ expoData:
    mode: 3
    scale: 0
    trimSource: 0
-   srcRaw: Ail
+   srcRaw: "Ail"
+   weight: 100
+   offset: 0
+   swtch: "NONE"
+   curve: 
+      type: 1
+      value: 0
    chn: 0
-   swtch: "NONE"
    flightModes: 000000000
-   weight: 100
    name: ""
-   offset: 0
-   curve: 
-      type: 1
-      value: 0
  -
    mode: 3
    scale: 0
    trimSource: 0
-   srcRaw: Ele
+   srcRaw: "Ele"
+   weight: 100
+   offset: 0
+   swtch: "NONE"
+   curve: 
+      type: 1
+      value: 0
    chn: 1
-   swtch: "NONE"
    flightModes: 000000000
-   weight: 100
    name: ""
-   offset: 0
-   curve: 
-      type: 1
-      value: 0
  -
    mode: 3
    scale: 0
    trimSource: 0
-   srcRaw: Thr
+   srcRaw: "Thr"
+   weight: 100
+   offset: 0
+   swtch: "NONE"
+   curve: 
+      type: 1
+      value: 0
    chn: 2
-   swtch: "NONE"
    flightModes: 000000000
-   weight: 100
    name: ""
-   offset: 0
-   curve: 
-      type: 1
-      value: 0
  -
    mode: 3
    scale: 0
    trimSource: 0
-   srcRaw: Rud
-   chn: 3
-   swtch: "NONE"
-   flightModes: 000000000
+   srcRaw: "Rud"
    weight: 100
-   name: ""
    offset: 0
+   swtch: "NONE"
    curve: 
       type: 1
       value: 0
+   chn: 3
+   flightModes: 000000000
+   name: ""
 flightModeData: 
    0:
       trim: 
@@ -285,7 +305,11 @@ flightModeData:
          8:
             val: 0
 thrTraceSrc: Thr
-switchWarningState: CuDu
+switchWarning: 
+   SC:
+      pos: up
+   SD:
+      pos: up
 rssiSource: none
 rfAlarms: 
    warning: 45
@@ -296,6 +320,7 @@ jitterFilter: GLOBAL
 moduleData: 
    1:
       type: TYPE_CROSSFIRE
+      antennaMode: MODE_PER_MODEL
       subType: 0
       channelsStart: 0
       channelsCount: 16
@@ -303,6 +328,9 @@ moduleData:
       mod: 
          crsf: 
             telemetryBaudrate: 0
+            crsfArmingMode: 0
+            crsfArmingTrigger: "NONE"
+            spare3: 0
 inputNames: 
    0:
       val: "Ail"
@@ -654,5 +682,24 @@ telemetrySensors:
          custom: 
             ratio: 0
             offset: 0
+screens: 
+   0:
+      type: SCRIPT
+      u: 
+         script: 
+            file: "ELRVTX"
 view: 0
 modelRegistrationID: "106248Q-"
+usbJoystickExtMode: 0
+usbJoystickIfMode: JOYSTICK
+usbJoystickCircularCut: 0
+radioGFDisabled: GLOBAL
+radioTrainerDisabled: GLOBAL
+modelHeliDisabled: GLOBAL
+modelFMDisabled: GLOBAL
+modelCurvesDisabled: GLOBAL
+modelGVDisabled: GLOBAL
+modelLSDisabled: GLOBAL
+modelSFDisabled: GLOBAL
+modelCustomScriptsDisabled: GLOBAL
+modelTelemetryDisabled: GLOBAL
