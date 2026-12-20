@@ -1,4 +1,4 @@
-checksum: 55963
+checksum: 10328
 manuallyEdited: 0
 timezoneMinutes: 0
 ppmunit: 0
@@ -98,7 +98,7 @@ speakerVolume: 15
 vBatMin: 64
 vBatMax: 84
 backlightBright: 27
-globalTimer: 41892
+globalTimer: 50118
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0

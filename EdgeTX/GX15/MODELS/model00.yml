@@ -733,33 +733,25 @@ telemetrySensors:
             offset: 0
 screenData: 
    0:
-      LayoutId: Layout1x1
+      LayoutId: Layout2x1
       layoutData: 
          zones: 
             0:
-               widgetName: "Outputs"
+               widgetName: "ExpressLRS Telemetry"
                widgetData: 
                   options: 
                      0:
                         type: Signed
                         value: 
-                           signedValue: 1
-                     1:
-                        type: Bool
+                           signedValue: 2
+            1:
+               widgetName: "ExpressLRS VTX Admin"
+               widgetData: 
+                  options: 
+                     0:
+                        type: Signed
                         value: 
-                           boolValue: 0
-                     2:
-                        type: Color
-                        value: 
-                           color: COLIDX5
-                     3:
-                        type: Color
-                        value: 
-                           color: COLIDX0
-                     4:
-                        type: Color
-                        value: 
-                           color: COLIDX3
+                           signedValue: 2
          options: 
             0:
                type: Bool
@@ -768,15 +760,15 @@ screenData:
             1:
                type: Bool
                value: 
-                  boolValue: 1
+                  boolValue: 0
             2:
                type: Bool
                value: 
-                  boolValue: 1
+                  boolValue: 0
             3:
                type: Bool
                value: 
-                  boolValue: 1
+                  boolValue: 0
             4:
                type: Bool
                value: 

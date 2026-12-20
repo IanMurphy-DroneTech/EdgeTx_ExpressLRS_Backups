@@ -1,21 +1,23 @@
-checksum: 64472
+checksum: 44840
 manuallyEdited: 0
-semver: 2.8.1
+timezoneMinutes: 0
+ppmunit: 0
+semver: 2.12.6
 board: tlite
 calib: 
-   Rud:
+   LH:
       mid: 1262
       spanNeg: 511
       spanPos: 490
-   Ele:
+   LV:
       mid: 764
       spanNeg: 506
       spanPos: 519
-   Thr:
+   RV:
       mid: 1242
       spanNeg: 436
       spanPos: 464
-   Ail:
+   RH:
       mid: 724
       spanNeg: 453
       spanPos: 478
@@ -27,6 +29,7 @@ backlightMode: backlight_mode_all
 antennaMode: MODE_PER_MODEL
 disableRtcWarning: 0
 keysBacklight: 0
+dontPlayHello: 0
 internalModule: TYPE_MULTIMODULE
 trainer: 
    mix: 
@@ -67,12 +70,13 @@ hapticLength: 2
 beepLength: 2
 hapticStrength: 2
 gpsFormat: 0
+audioMuteEnable: 0
 speakerPitch: 0
 speakerVolume: 7
 vBatMin: 32
 vBatMax: 42
 backlightBright: 0
-globalTimer: 131570
+globalTimer: 143274
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0
@@ -84,6 +88,7 @@ disableRssiPoweroffAlarm: 0
 USBMode: 0
 jackMode: 0
 ttsLanguage: "en"
+uiLanguage: "en"
 beepVolume: 2
 wavVolume: 4
 varioVolume: 2
@@ -95,21 +100,38 @@ serialPort:
    VCP:
       mode: CLI
       power: 0
-backlightColor: 0
 switchConfig: 
    SA:
-      type: 3pos
       name: ""
+      type: 3POS
    SB:
-      type: 3pos
       name: ""
+      type: 3POS
    SC:
-      type: 2pos
       name: ""
+      type: 2POS
    SD:
-      type: 2pos
       name: ""
+      type: 2POS
+backlightColor: 0
 bluetoothName: ""
 ownerRegistrationID: "106248Q-"
 rotEncMode: 0
 uartSampleMode: 0
+radioGFDisabled: 0
+radioTrainerDisabled: 0
+modelHeliDisabled: 0
+modelFMDisabled: 0
+modelCurvesDisabled: 0
+modelGVDisabled: 0
+modelLSDisabled: 0
+modelSFDisabled: 0
+modelCustomScriptsDisabled: 1
+modelTelemetryDisabled: 0
+disableTrainerPoweroffAlarm: 0
+disablePwrOnOffHaptic: 0
+modelQuickSelect: 0
+oneLogPerDay: 0
+keyLockEnabled: 0
+invertLCD: 0
+pwrOffIfInactive: 0

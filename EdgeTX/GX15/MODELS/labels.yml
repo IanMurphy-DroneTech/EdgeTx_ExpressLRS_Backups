@@ -16,12 +16,13 @@ Models:
     mod0type: 5
     labels: ""
     bitmap: ""
-    lastopen: 1797771949
+    lastopen: 1797785944
   model2.yml:
-    hash: "c6420000945dbd68"
+    hash: "22470000945dc585"
     name: "ELRS 100Hz250mW"
+    mod0id: 1
     mod0type: 5
     labels: ""
     bitmap: ""
-    lastopen: 1797771958
+    lastopen: 1797786028
 
