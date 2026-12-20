@@ -1,0 +1,27 @@
+Labels:
+  "Favorites":
+Sort: 1
+Models:
+  model1.yml:
+    hash: "413c000072286ca8"
+    name: "AERO"
+    mod0id: 2
+    mod0type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 953413308
+  model00.yml:
+    hash: "c6420000945db868"
+    name: "ELRS 250Hz100mW"
+    mod0type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 1797771949
+  model2.yml:
+    hash: "c6420000945dbd68"
+    name: "ELRS 100Hz250mW"
+    mod0type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 1797771958
+
