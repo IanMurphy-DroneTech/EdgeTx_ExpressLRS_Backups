@@ -1,0 +1,61 @@
+Labels:
+  "Favorites":
+Sort: 1
+Models:
+  model1.yml:
+    hash: "203c00009e55d689"
+    name: "INAV Wing ELRS9"
+    mod1id: 9
+    mod1type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 0
+  model2.yml:
+    hash: "c50d000021ec7d01"
+    name: "OFF"
+    labels: ""
+    bitmap: ""
+    lastopen: 0
+  model3.yml:
+    hash: "eb47000021ec0800"
+    name: "Ardupilot CRSF"
+    mod1type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 0
+  model4.yml:
+    hash: "3a3600005456e09d"
+    name: "Ardupilot SIYI"
+    mod1type: 6
+    mod1rf: 126
+    labels: ""
+    bitmap: ""
+    lastopen: 1677413788
+  model6.yml:
+    hash: "7b43000021289201"
+    name: "ELRS"
+    mod1id: 2
+    mod1type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 13
+  model8.yml:
+    hash: "f712000021283600"
+    name: "SIM"
+    labels: ""
+    bitmap: ""
+    lastopen: 946684904
+  model5.yml:
+    hash: "bc21000021288d00"
+    name: "ELRS2"
+    mod1type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 946684813
+  model7.yml:
+    hash: "531d000021285902"
+    name: "SIM2"
+    labels: ""
+    bitmap: ""
+    lastopen: 946684874
+
