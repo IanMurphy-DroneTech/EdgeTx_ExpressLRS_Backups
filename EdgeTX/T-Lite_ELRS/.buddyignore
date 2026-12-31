@@ -1,0 +1,10 @@
+# Paths that EdgeTX Buddy's Folder compare leaves alone, on the SD card
+# and in this folder. Same syntax as .gitignore. Hidden files and folders,
+# such as .git, are always skipped.
+README*
+LICENSE*
+
+# Flight logs the radio writes to the SD card (telemetry and switch
+# positions, as .csv files), when a Logs special or global function is on
+LOGS/
+*.uf2
