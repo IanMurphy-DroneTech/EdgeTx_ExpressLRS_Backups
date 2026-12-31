@@ -1,8 +1,8 @@
-checksum: 233
+checksum: 27733
 manuallyEdited: 0
 timezoneMinutes: 0
 ppmunit: 0
-semver: 2.11.2
+semver: 2.12.6
 board: x7access
 calib: 
    LH:
@@ -84,7 +84,7 @@ speakerVolume: 12
 vBatMin: 60
 vBatMax: 80
 backlightBright: 0
-globalTimer: 7332
+globalTimer: 8536
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0
@@ -96,6 +96,7 @@ disableRssiPoweroffAlarm: 0
 USBMode: 0
 jackMode: 0
 ttsLanguage: "en"
+uiLanguage: "en"
 beepVolume: 2
 wavVolume: 2
 varioVolume: 2
@@ -114,23 +115,26 @@ potsConfig:
       name: ""
 switchConfig: 
    SA:
-      type: 3pos
       name: ""
+      type: 3POS
    SB:
-      type: 3pos
       name: ""
+      type: 3POS
    SC:
-      type: 3pos
       name: ""
+      type: 3POS
    SD:
-      type: 3pos
       name: ""
+      type: 3POS
    SF:
-      type: 2pos
       name: ""
+      type: 2POS
    SH:
-      type: toggle
       name: ""
+      type: TOGGLE
+   SI:
+      name: ""
+      type: NONE
 backlightColor: 0
 bluetoothName: ""
 ownerRegistrationID: " 77XK0P-"
@@ -148,5 +152,8 @@ modelCustomScriptsDisabled: 1
 modelTelemetryDisabled: 0
 disableTrainerPoweroffAlarm: 0
 disablePwrOnOffHaptic: 0
+modelQuickSelect: 0
+oneLogPerDay: 0
+keyLockEnabled: 0
 invertLCD: 0
 pwrOffIfInactive: 0

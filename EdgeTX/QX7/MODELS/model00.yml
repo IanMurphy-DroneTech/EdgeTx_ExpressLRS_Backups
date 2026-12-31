@@ -1,4 +1,4 @@
-semver: 2.11.2
+semver: 2.12.6
 header: 
    name: "mLRS01"
 telemetryProtocol: 0
@@ -302,6 +302,7 @@ jitterFilter: GLOBAL
 moduleData: 
    1:
       type: TYPE_CROSSFIRE
+      antennaMode: MODE_PER_MODEL
       subType: 0
       channelsStart: 0
       channelsCount: 16
