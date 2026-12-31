@@ -1,4 +1,4 @@
-checksum: 42946
+checksum: 2467
 manuallyEdited: 0
 timezoneMinutes: 0
 ppmunit: 0
@@ -6,25 +6,25 @@ semver: 2.12.6
 board: x9lite
 calib: 
    LH:
-      mid: 1075
-      spanNeg: 628
-      spanPos: 639
+      mid: 1076
+      spanNeg: 633
+      spanPos: 636
    LV:
-      mid: 942
-      spanNeg: 770
-      spanPos: 755
+      mid: 892
+      spanNeg: 724
+      spanPos: 802
    RV:
-      mid: 1149
-      spanNeg: 739
-      spanPos: 785
+      mid: 1145
+      spanNeg: 741
+      spanPos: 787
    RH:
       mid: 937
       spanNeg: 700
-      spanPos: 732
+      spanPos: 726
    P1:
-      mid: 1023
-      spanNeg: 1008
-      spanPos: 1008
+      mid: 1044
+      spanNeg: 1027
+      spanPos: 987
 currModel: 0
 contrast: 15
 vBatWarn: 65
@@ -53,7 +53,7 @@ trainer:
          srcChn: 3
          mode: REPL
          studWeight: 100
-view: 0
+view: 2
 fai: 0
 beepMode: mode_nokeys
 alarmsFlash: 0
@@ -80,7 +80,7 @@ speakerVolume: 12
 vBatMin: 60
 vBatMax: 80
 backlightBright: 0
-globalTimer: 218
+globalTimer: 3767
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0
@@ -94,9 +94,9 @@ jackMode: 0
 ttsLanguage: "en"
 uiLanguage: "en"
 beepVolume: 2
-wavVolume: 4
+wavVolume: 2
 varioVolume: 2
-backgroundVolume: 3
+backgroundVolume: 2
 varioPitch: 0
 varioRange: 0
 varioRepeat: 0

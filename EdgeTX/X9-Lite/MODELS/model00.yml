@@ -1,6 +1,6 @@
 semver: 2.12.6
 header: 
-   name: "MODEL01"
+   name: "ELRS"
 telemetryProtocol: 0
 thrTrim: 0
 noGlobalFunctions: 0
@@ -161,6 +161,20 @@ rfAlarms:
 thrTrimSw: 0
 potsWarnMode: WARN_OFF
 jitterFilter: GLOBAL
+moduleData: 
+   1:
+      type: TYPE_CROSSFIRE
+      antennaMode: MODE_PER_MODEL
+      subType: 0
+      channelsStart: 0
+      channelsCount: 16
+      failsafeMode: NOT_SET
+      mod: 
+         crsf: 
+            telemetryBaudrate: 1
+            crsfArmingMode: 0
+            crsfArmingTrigger: "NONE"
+            spare3: 0
 inputNames: 
    0:
       val: "Rud"
