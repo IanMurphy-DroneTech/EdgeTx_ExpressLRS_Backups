@@ -11,7 +11,7 @@ Models:
     bitmap: ""
     lastopen: 1798732605
   model2.yml:
-    hash: "444a00009f5d8d80"
+    hash: "444a00009f5dfa84"
     name: "ELRS 250Hz100mW"
     mod0type: 5
     labels: ""
@@ -34,7 +34,7 @@ Models:
     bitmap: ""
     lastopen: 1798733283
   model5.yml:
-    hash: "414a00009f5d4d81"
+    hash: "414a00009f5d6f84"
     name: "ELRS External"
     mod1type: 5
     labels: ""
