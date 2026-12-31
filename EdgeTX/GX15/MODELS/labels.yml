@@ -9,41 +9,41 @@ Models:
     mod0type: 5
     labels: ""
     bitmap: ""
-    lastopen: 953413308
-  model00.yml:
-    hash: "b6410000995d35b2"
-    name: "ELRS 250100 Ext"
-    mod1type: 5
-    labels: ""
-    bitmap: ""
-    lastopen: 1798731562
+    lastopen: 1798732605
   model2.yml:
-    hash: "4b4700009d5d059c"
-    name: "ELRS 100Hz250mW"
-    mod0id: 1
+    hash: "444a00009f5d8d80"
+    name: "ELRS 250Hz100mW"
     mod0type: 5
     labels: ""
     bitmap: ""
-    lastopen: 1798237077
+    lastopen: 1798734939
   model3.yml:
-    hash: "4b470000995d9db1"
+    hash: "6d4a00009f5db980"
     name: "ELRS 100Hz250mW"
     mod0id: 1
     mod0type: 5
     labels: ""
     bitmap: ""
-    lastopen: 1797786028
+    lastopen: 1798733091
   model4.yml:
-    hash: "954600009f5d3379"
+    hash: "e04900009f5d1181"
     name: "Crossfire"
+    mod1id: 1
     mod1type: 5
     labels: ""
     bitmap: ""
-    lastopen: 1798731441
+    lastopen: 1798733283
   model5.yml:
-    hash: ""
+    hash: "414a00009f5d4d81"
+    name: "ELRS External"
+    mod1type: 5
+    labels: ""
+    bitmap: ""
+    lastopen: 1798733314
+  model6.yml:
+    hash: "191c00009f5d7c7f"
     name: "Blank"
     labels: ""
     bitmap: ""
-    lastopen: 1798731297
+    lastopen: 1798732729
 

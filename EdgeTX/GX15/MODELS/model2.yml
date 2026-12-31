@@ -1,9 +1,6 @@
 semver: 2.12.6
 header: 
-   name: "ELRS 100Hz250mW"
-   modelId: 
-      0:
-         val: 1
+   name: "ELRS 250Hz100mW"
    bitmap: ""
    labels: ""
 timers: 
@@ -736,11 +733,11 @@ telemetrySensors:
             offset: 0
 screenData: 
    0:
-      LayoutId: Layout2x1
+      LayoutId: Layout2P1
       layoutData: 
          zones: 
             0:
-               widgetName: "ExpressLRS Telemetry"
+               widgetName: "ExpressLRS VTX Admin"
                widgetData: 
                   options: 
                      0:
@@ -748,7 +745,31 @@ screenData:
                         value: 
                            signedValue: 2
             1:
-               widgetName: "ExpressLRS VTX Admin"
+               widgetName: "ModelBmp"
+               widgetData: 
+                  options: 
+                     0:
+                        type: Color
+                        value: 
+                           color: COLIDX3
+                     1:
+                        type: Unsigned
+                        value: 
+                           unsignedValue: 4
+                     2:
+                        type: Bool
+                        value: 
+                           boolValue: 0
+                     3:
+                        type: Color
+                        value: 
+                           color: COLIDX5
+                     4:
+                        type: Bool
+                        value: 
+                           boolValue: 1
+            2:
+               widgetName: "ExpressLRS Telemetry"
                widgetData: 
                   options: 
                      0:

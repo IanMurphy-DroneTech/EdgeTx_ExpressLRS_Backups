@@ -1,6 +1,9 @@
 semver: 2.12.6
 header: 
    name: "Crossfire"
+   modelId: 
+      1:
+         val: 1
    bitmap: ""
    labels: ""
 timers: 
