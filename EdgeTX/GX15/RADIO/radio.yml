@@ -1,4 +1,4 @@
-checksum: 10328
+checksum: 13254
 manuallyEdited: 0
 timezoneMinutes: 0
 ppmunit: 0
@@ -98,7 +98,7 @@ speakerVolume: 15
 vBatMin: 64
 vBatMax: 84
 backlightBright: 27
-globalTimer: 50118
+globalTimer: 65190
 bluetoothBaudrate: 0
 bluetoothMode: OFF
 countryCode: 0
@@ -254,7 +254,7 @@ switchConfig:
          r: 0
          g: 0
          b: 0
-currModelFilename: "model2.yml"
+currModelFilename: "model00.yml"
 blOffBright: 4
 bluetoothName: ""
 ownerRegistrationID: ""
